@@ -535,7 +535,7 @@ class LiveSimulator:
     # --------------------------------------------------------------- report
 
     def _maybe_report(self, force: bool = False) -> None:
-        if not force:
+        if not force and self._last_report > 0:
             interval = self.settings.report_every_hours * 3600
             if time.monotonic() - self._last_report < interval:
                 return
