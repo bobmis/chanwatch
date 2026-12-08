@@ -76,10 +76,14 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--samples",
         type=Path,
-        default=BASE_DIR / "data" / "samples" / "ChinapumpWXC011.jsonl",
-        help="频道历史消息 JSONL",
+        default=BASE_DIR / "data" / "samples" / "sample.jsonl",
+        help="频道历史消息 JSONL（用 python -m sim.fetch_history 生成）",
     )
-    parser.add_argument("--channel", default="ChinapumpWXC011")
+    parser.add_argument(
+        "--channel",
+        default="channel",
+        help="报告里显示的频道名（不影响解析，默认 channel）",
+    )
     parser.add_argument(
         "--config",
         type=Path,
@@ -257,7 +261,14 @@ def main(argv: list[str] | None = None) -> int:
             f.write(json.dumps(trade.to_dict(), ensure_ascii=False) + "\n")
 
     generated = datetime.now(timezone.utc)
-    report = build_markdown(signals, trades, params, symbol_map, generated)
+    report = build_markdown(
+        signals,
+        trades,
+        params,
+        symbol_map,
+        generated,
+        title=f"{args.channel} 频道跟单模拟报告",
+    )
     stamp = generated.strftime("%Y%m%d-%H%M")
     name = args.report_name or f"sim-{args.channel}-{stamp}.md"
     report_path = args.out_dir / name

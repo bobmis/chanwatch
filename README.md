@@ -285,7 +285,8 @@ python sim_replay.py --samples data/samples/my.jsonl --fill-window-hours 72 --ma
 
 | 参数 | 默认 | 说明 |
 | --- | --- | --- |
-| `--samples` | `data/samples/ChinapumpWXC011.jsonl` | 输入 JSONL |
+| `--samples` | `data/samples/sample.jsonl` | 输入 JSONL |
+| `--channel` | `channel` | 报告里显示的频道名 |
 | `--limit` | `0` | 只回放最近 N 条 |
 | `--margin` | `100` | 每单保证金 U |
 | `--default-leverage` | `10` | 信号没写杠杆时使用 |
