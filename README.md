@@ -102,7 +102,7 @@ python main.py run --no-sim
   "push_deletes": false,
   "data_dir": "data",
   "wxpusher": {
-    "enabled": true,
+    "enabled": false,
     "app_token": "AT_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
     "uids": [
       "UID_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
@@ -144,7 +144,7 @@ python main.py run --no-sim
 | `initial_backfill` | `0` | 首次运行补发最近 N 条；0 = 只建立基线 |
 | `push_edits` / `push_deletes` | `false` | 是否推送编辑/删除通知 |
 | `data_dir` | `data` | 数据目录，相对 `config.json` |
-| `wxpusher.enabled` | `true` | 是否启用 WxPusher |
+| `wxpusher.enabled` | `false` | 填好 token/UID 后再改成 `true` |
 | `wxpusher.app_token` | `AT_xxx` | WxPusher 应用 token |
 | `wxpusher.uids` | `["UID_xxx"]` | 接收消息的微信用户 UID |
 | `serverchan.send_key` | `SCT_xxx` | Server酱 SendKey |
