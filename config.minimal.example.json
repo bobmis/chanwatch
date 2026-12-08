@@ -1,0 +1,28 @@
+{
+  "api_id": 123456,
+  "api_hash": "0123456789abcdef0123456789abcdef",
+  "phone": "+8613800000000",
+  "password": "",
+  "proxy": "",
+  "channels": [
+    "example_channel_1"
+  ],
+  "poll_interval_sec": 45,
+  "initial_backfill": 0,
+  "push_edits": false,
+  "push_deletes": false,
+  "data_dir": "data",
+  "wxpusher": {
+    "enabled": false,
+    "app_token": "",
+    "uids": [],
+    "topic_ids": []
+  },
+  "serverchan": {
+    "enabled": false,
+    "send_key": ""
+  },
+  "simulation": {
+    "enabled": false
+  }
+}

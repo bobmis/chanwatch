@@ -1,0 +1,45 @@
+{
+  "api_id": 123456,
+  "api_hash": "0123456789abcdef0123456789abcdef",
+  "phone": "+8613800000000",
+  "password": "",
+  "proxy": "socks5://127.0.0.1:7897",
+  "channels": [
+    "example_channel_1",
+    "example_channel_2"
+  ],
+  "poll_interval_sec": 45,
+  "initial_backfill": 0,
+  "push_edits": false,
+  "push_deletes": false,
+  "data_dir": "data",
+  "wxpusher": {
+    "enabled": true,
+    "app_token": "AT_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "uids": [
+      "UID_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    ],
+    "topic_ids": []
+  },
+  "serverchan": {
+    "enabled": false,
+    "send_key": "SCT_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "simulation": {
+    "enabled": true,
+    "margin": 100,
+    "leverage": 10,
+    "max_leverage": 10,
+    "modes": [
+      "follow",
+      "fade"
+    ],
+    "poll_interval_sec": 60,
+    "report_every_hours": 24,
+    "fill_window_hours": 24,
+    "max_hold_hours": 168,
+    "fee": 0.0005,
+    "slippage": 0.0002,
+    "http_proxy": ""
+  }
+}
